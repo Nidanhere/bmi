@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeFIt</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <section>
+        <div class="nav">
+            <div class="nav-image">
+                <img src="./media/befit logo.png" alt="" width="100px">
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="#calculator">CALCULATOR</a></li>
+                    <li><a href="#about">ABOUT BMI</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="calculator" id="calculator">
+        <div class="calculator-left">
+            <h1 class="calculator-left-h1">BODY MASS <br> INDEX CALCULATOR</h1>
+            <P class="calculator-left-p">Body Mass Index (BMI) is a simple number that helps you understand if your weight is appropriate for your height. It is calculated using your weight and height</P>
+        </div>
+        <div class="calculator-right">
+            <div class="details">
+                <h1 class="details-h1">Enter your details below</h1>
+                <div class="labelandinput">
+                    <div>
+                        <label for="">Height</label> <br>
+                        <input type="number" placeholder="height in cm" id="height" min="50" max="300">
+                    </div>
+                    <div>
+                        <label for="">Weight</label> <br>
+                        <input type="number" placeholder="weight in kg" id="weight" min="10" max="500">
+                    </div>
+                </div>
+                <button id="calculateBtn">CHECK BMI</button>
+                <div id="bmiResult"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about bmi -->
+     <section class="about" id="about">
+        <div class="about-left">
+            <div class="img-container">
+                <img src="./media/about.png" alt="" width="350px" class="about-img">
+            </div>
+        </div>
+        <div class="about-right">
+            <h1 class="about-h1">What your BMI result means</h1>
+            <p class="about-para">Your BMI shows whether your weight is in a healthy range for your height. A lower BMI (below 18.5) may suggest that you are underweight, while a higher BMI (25 or above) may indicate that you are overweight or obese. A BMI between 18.5 and 24.9 is generally considered healthy for most adults. However, BMI is only a simple guide — it does not measure body fat directly, and it may not reflect health accurately for athletes, very muscular people, or different age groups. Always use your BMI as a starting point and consult a healthcare professional for personalized advice</p>
+        </div>
+
+     </section>
+     <section class="category">
+        <div class="row">
+            <div class="col">
+                <h1 class="category-h1">Underweight (BMI < 18.5)</h1>
+                <p class="category-p">You are below the healthy weight range. Consider a nutritious diet to gain weight safely</p>
+            </div>
+            <div class="col">
+                <h1 class="category-h1">Normal weight (BMI 18.5–24.9)</h1>
+                <p class="category-p">Your weight is in the healthy range. Keep up your balanced diet and regular exercise</p>
+            </div>
+            <div class="col">
+                <h1 class="category-h1">Overweight (BMI 25–29.9)</h1>
+                <p class="category-p">You are above the healthy weight range. Focus on a balanced diet and regular physical activity</p>
+            </div>
+            <div class="col">
+                <h1 class="category-h1">Obese (BMI ≥ 30)</h1>
+                <p class="category-p">Your BMI is in the obese range. It’s important to consult a healthcare professional for guidance</p>
+            </div>
+        </div>
+     </section>
+</body>
+<script src="./script.js"></script>
+</html>

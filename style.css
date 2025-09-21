@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #fefffefc;
+    font-family: "Noto Sans", sans-serif;
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+    padding: 10px;
+}
+.nav-links ul li a{
+    text-decoration: none;
+    color:black ;
+    font-weight: 600;
+    font-size: 15px;
+}
+.nav-links ul li a:hover{
+    border-bottom: 3px solid #28a745;
+    padding-bottom: 5px;
+}
+/* about */
+
+.about{
+    display: flex;
+    align-items: center;
+    padding-top: 200px;
+}
+.about-left{
+    width: 50%;
+    padding-left: 150px;
+}
+.about-right{
+    width: 50%;
+    padding-right: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.img-container{
+    background-color: #20c99639;
+    width: 350px;
+    box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.096);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    height: 308px;
+    position: relative;
+}
+.about-img{
+    position: absolute;
+    top: -160px;
+}
+.about-h1{
+    color: #28a745;
+}
+.about-para{
+    line-height:1.6;
+    font-size: 17px;
+    color: #333333;
+}
+/* calculator */
+.calculator{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding-top: 90px;
+
+}
+.calculator-left{
+    width: 50%;
+    padding-left: 100px;
+}
+.calculator-right{
+    width: 50%;
+    padding-right: 100px;
+}
+.calculator-left-h1{
+    color: #28a745;
+}
+.calculator-left-p{
+    line-height:1.6;
+    font-size: 17px;
+    color: #333333;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    background-color: white;
+    height: 300px;
+    border-radius: 40px;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.129);
+    gap: 30px;
+    justify-content: center;
+
+}
+.details-h1{
+    color: black;
+    text-align: center;
+    font-size: 25px;
+}
+.labelandinput{
+    display: flex;
+    gap: 20px;
+}
+/* .details a{
+    display: inline-block;
+    color: white;
+    background-color: #28a745;
+    padding: 13px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.details a:hover{
+    background-color: #218838;
+} */
+ button#calculateBtn {
+    display: inline-block;
+    color: white;
+    background-color: #28a745;
+    padding: 13px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button#calculateBtn:hover {
+    background-color: #218838;
+}
+
+label{
+    color: #333333;
+    font-size: smaller;
+}
+input{
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #28a745;
+    margin-top: 8px;
+}
+input:hover{
+    border: 2px solid #218838;
+}
+/* category */
+
+/* Category Section */
+.category {
+    padding: 80px 50px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.category .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.category .col {
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 15px rgba(0,0,0,0.1);
+    width: 230px; /* card width */
+}
+
+/* Headings colored according to category */
+.category .col:nth-child(1) .category-h1 { color: #03A9F4; } /* Underweight - blue */
+.category .col:nth-child(2) .category-h1 { color: #28a745; } /* Normal weight - green */
+.category .col:nth-child(3) .category-h1 { color: #FF9800; } /* Overweight - orange */
+.category .col:nth-child(4) .category-h1 { color: #F44336; } /* Obese - red */
+
+.category-h1 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.category-p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333333;
+}
